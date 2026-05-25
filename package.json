@@ -1,0 +1,18 @@
+{
+  "name": "harness-base",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Composable TypeScript harness runtime and project/module framework.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "example:ticket": "tsx examples/ticket-project/run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
